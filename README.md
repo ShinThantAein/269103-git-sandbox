@@ -35,9 +35,17 @@
    * Explain why it's essential for new engineers (in your own words)
 
 **Answer:** 
-*TYPE_YOUR_ANSWER_HERE*
+1. "ls" command
+The ls command lists the files and folders in the current directory. It helps users see what files are available and understand the folder structure.
+
+This is essential for new engineers because they need to check project files and know where they are working.
+
+2 "cd" command
+The cd command is used to change from one directory to another. It allows users to navigate through the file system.
+
+This is important for new engineers because they often move between different project folders while working in the terminal.
 
 2. After one and a half years in the ISNE program, what advice would you give to prospective ISNE students? (Minimum 50 words)
 
 **Answer:** 
-*TYPE_YOUR_ANSWER_HERE*
+After one and a half years in the ISNE program, my advice to prospective students is not to focus only on academics. Studying is important, but university life is more than just staying in your room and doing assignments. Spend time with your friends, join activities, and explore the campus. First year is not extremely difficult, so you do not need to study all day. Try to balance your academic responsibilities with social life and personal growth. University is also about building memories, connections, and experiences that shape who you become.
